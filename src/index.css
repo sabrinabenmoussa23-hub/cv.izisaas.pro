@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-neige font-sans text-graphite antialiased;
+    overflow-x: hidden;
+  }
+  ::selection {
+    @apply bg-corail text-white;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-corail;
+  }
+}
+
+@layer components {
+  .magnetic {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-semibold;
+    transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+      box-shadow 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94), background-color 0.35s;
+  }
+  .magnetic:hover {
+    transform: scale(1.03);
+  }
+  .lift {
+    transition: transform 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94), color 0.25s;
+  }
+  .lift:hover {
+    transform: translateY(-1px);
+  }
+  .underline-anim {
+    background: linear-gradient(currentColor, currentColor) left bottom / 0 1px no-repeat;
+    transition: background-size 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  a:hover .underline-anim {
+    background-size: 100% 1px;
+  }
+  .exp-card {
+    box-shadow: 0 10px 30px -18px rgba(28, 28, 30, 0.25);
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.4s;
+  }
+  .exp-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 30px 60px -24px rgba(28, 28, 30, 0.35);
+  }
+}
+
+/* Bruit global (feTurbulence) */
+.noise {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0.05;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+  }
+}

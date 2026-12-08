@@ -1,0 +1,44 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 911 >>
+stream
+BT /F1 22 Tf 60 732 Td (Camille Moreau) Tj ET
+BT /F1 13 Tf 60 703 Td (Designer Produit & Expérience Utilisateur - Lyon) Tj ET
+BT /F1 10 Tf 60 681 Td (DOCUMENT D'EXEMPLE : contenu fictif, à remplacer par votre vrai CV.) Tj ET
+BT /F1 10 Tf 60 659 Td (camille.moreau@example.com - 01 99 00 12 34) Tj ET
+BT /F1 14 Tf 60 628 Td (Expérience) Tj ET
+BT /F1 11 Tf 60 604 Td (2022 - aujourd'hui : Lead Designer Produit, Atelier Lumen) Tj ET
+BT /F1 11 Tf 60 580 Td (2019 - 2022 : Designer UX/UI, Studio Méridien) Tj ET
+BT /F1 11 Tf 60 556 Td (2017 - 2019 : Designer d'interface, Maison Virel) Tj ET
+BT /F1 14 Tf 60 525 Td (Compétences) Tj ET
+BT /F1 11 Tf 60 501 Td (Design UI, recherche utilisateur, prototypage, design system, front-end) Tj ET
+BT /F1 14 Tf 60 470 Td (Formation) Tj ET
+BT /F1 11 Tf 60 446 Td (2017 : Master Design Numérique) Tj ET
+BT /F1 11 Tf 60 421 Td (2015 : Licence Information et Communication) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000338 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1300
+%%EOF
